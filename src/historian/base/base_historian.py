@@ -1877,10 +1877,10 @@ class BaseQueryHistorianAgent(Agent):
                 for d in os.listdir(os.getcwd()):
                     if d.endswith(".agent-data"):
                         agent_data_dir = os.path.join(os.getcwd(), d)
-                time_parser = yacc.yacc(write_tables=0,
+                time_parser = yacc.yacc(write_tables=0, debug=False,
                                         outputdir=agent_data_dir)
             else:
-                time_parser = yacc.yacc(write_tables=0)
+                time_parser = yacc.yacc(write_tables=0, debug=False)
         super(BaseQueryHistorianAgent, self).__init__(**kwargs)
 
     @RPC.export

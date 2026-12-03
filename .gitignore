@@ -11,3 +11,7 @@ pip-wheel-metadata/
 site/
 poetry.lock
 .venv/
+
+# PLY's generated parser artifacts (the query time parser is built in memory)
+parser.out
+parsetab.py
